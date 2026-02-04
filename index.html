@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating hearts -->
+  <div id="hearts" class="floating-hearts hidden"></div>
+
+  <!-- LANDING -->
+  <section class="screen landing" id="question">
+    <h1>Will you be my Valentine?</h1>
+
+    <div class="actions">
+      <button id="yes" class="choice yes-btn">Yes</button>
+      <button id="no" class="choice no-btn">No</button>
+    </div>
+  </section>
+
+  <!-- STORY PAGE -->
+  <section class="screen hidden" id="answer">
+
+    <!-- Celebration -->
+    <div class="celebration-overlay hidden" id="celebration">
+      <img src="https://media.tenor.com/0AVbKGY_MxMAAAAC/cute-happy.gif" />
+    </div>
+
+    <div id="content" class="hidden">
+
+      <div class="message reveal">I choose you.</div>
+
+      <section class="story" id="storyStart">
+        <p class="reveal">
+          Somewhere between late-night conversations and quiet pauses,
+          between laughter that came too easily and silences that felt safe,
+          you slowly became the place my heart learned to rest.
+        </p>
+
+        <p class="reveal">
+          Loving you isn’t loud. It’s gentle. It’s steady.
+          It’s in the way ordinary days feel warmer,
+          and in how even uncertainty feels easier when I know you’re there.
+        </p>
+
+        <p class="reveal">
+          I don’t love you because everything is perfect.
+          I love you because even the imperfect moments
+          feel honest, real, and worth holding onto with you.
+        </p>
+      </section>
+
+      <!-- PHOTOS -->
+      <section class="memories">
+        <div class="memory reveal">
+          <img src="images/photo1.jpg" />
+          <span>The day everything felt easy</span>
+        </div>
+        <div class="memory reveal">
+          <img src="images/photo2.jpg" />
+          <span>My favorite place</span>
+        </div>
+        <div class="memory reveal">
+          <img src="images/photo3.jpg" />
+          <span>Always us</span>
+        </div>
+      </section>
+
+      <div class="ending reveal zoom">
+        HAPPY VALENTINE’S DAY
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
